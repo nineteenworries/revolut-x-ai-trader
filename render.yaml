@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: revolut-telegram-ai-trader
+    runtime: docker
+    plan: starter
+    autoDeploy: true
