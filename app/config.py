@@ -7,6 +7,7 @@ load_dotenv()
 @dataclass(frozen=True)
 class Config:
     telegram_token: str = os.getenv("TELEGRAM_BOT_TOKEN", "")
+    allowed_user_id: str = os.getenv("TELEGRAM_ALLOWED_USER_ID", "")
     trading_mode: str = os.getenv("TRADING_MODE", "paper").lower()
     exchange_id: str = os.getenv("EXCHANGE_ID", "binance")
     symbol: str = os.getenv("SYMBOL", "BTC/EUR")
